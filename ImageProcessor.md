@@ -8,7 +8,7 @@
               {
                 "filter_name": "함수 이름",
                 "params": {
-                  "파라미터 이름": float
+                  "파라미터 이름": "입력 값"
                 }
               }
             ]
@@ -31,7 +31,7 @@
         "filter_name": "apply_clahe",
         "params": {
           "clip_limit": 1.0,
-          "tile_grid_size": (8, 8)
+          "tile_grid_size": [8, 8]
         }
       }
 ```
