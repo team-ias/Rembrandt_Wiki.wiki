@@ -1,8 +1,10 @@
 ## ImageProcessor
 * 이미지 전처리 함수 모음 class
 
-## AutomaticFoodFilter
+## AutomaticFoodFilter(config_file, section_name)
 * JSON 파일을 이용해서 ImageProcessor 내의 함수를 순차적으로 적용한 결과를 얻을 수 있는 class
+  * config_file: JSON file path
+  * section_name: 원하는 음식물 이름
 
 ## SharpeningFilter
 * sharpening 필터를 선택해서 적용할 수 있는 class
