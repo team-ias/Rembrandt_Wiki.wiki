@@ -1,6 +1,6 @@
 # [Rembrandt HOME](https://github.com/nextlab-ai/image_preprocessing/wiki)
 ## [image_filter_class](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class)
-* ### [ImageProcessor](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#imageprocessor)
+* ### [ImageProcessor](https://github.com/nextlab-ai/image_preprocessing/wiki/ImageProcessor)
 * ### [AutomaticFoodFilter](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#automaticfoodfilterconfig_file-section_name)
 * ### [BGR](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#bgr)
 * ### [기타 함수](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#%EA%B8%B0%ED%83%80-%ED%95%A8%EC%88%98)
