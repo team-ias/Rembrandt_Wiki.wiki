@@ -19,16 +19,18 @@ result_image = pork.process_image(test_image)
 
 ## BGR
 * ### 기본
-  * RED
-  * ORANGE
-  * YELLOW
-  * GREEN
-  * BLUE
-  * MIDNIGHT_BLUE
-  * PURPLE
-  * PINK
-  * BLACK
-  * WHITE
+    | **Color**      | **BGR**            |
+    |:--------------:|:------------------:|
+    | RED            | (0, 0, 255)        |
+    | ORANGE         | (0, 165, 255)      |
+    | YELLOW         | (255, 255, 0)      |
+    | GREEN          | (0, 255, 0)        |
+    | BLUE           | (255, 0, 0)        |
+    | MIDNIGHT_BLUE  | (112, 25, 25)      |
+    | PURPLE         | (150, 123, 220)    |
+    | PINK           | (203, 192, 255)    |
+    | BLACK          | (0, 0, 0)          |
+    | WHITE          | (255, 255, 255)    |
 * ### custom 색 추가 함수    
   **`BGR.add_color('GOLD', (255, 215, 0))`**
 
