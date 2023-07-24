@@ -158,3 +158,179 @@
         "filter_name": "equalize",
         "params": {}
       }
+
+## convert_scale
+* 이미지의 스케일을 조정하고 밝기를 변경합니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+  * alpha (float): 스케일 매개변수. 기본값은 1.5입니다.
+  * beta (float): 밝기 매개변수. 기본값은 30입니다.
+* Returns:
+  * numpy.ndarray: 스케일과 밝기가 조정된 이미지.
+
+* json        
+
+      {
+        "filter_name": "convert_scale",
+        "params": {
+          "alpha": 1.5,
+          "beta": 30
+        }
+      }
+
+## adjust_gamma
+* 이미지의 감마값을 조정하여 밝기를 변경합니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+  * gamma (float): 조정할 감마값. 기본값은 1.0입니다.
+* Returns:
+  * numpy.ndarray: 감마값이 조정된 이미지.
+
+* json        
+
+      {
+        "filter_name": "adjust_gamma",
+        "params": {
+          "gamma": 1.0
+        }
+      }
+
+## get_image_brightness
+* 주어진 이미지의 밝기를 계산합니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+* Returns:
+  * float: 이미지의 평균 밝기.
+
+* json        
+
+      {
+        "filter_name": "get_image_brightness",
+        "params": {}
+      }
+
+## auto_adjust_gamma
+* 주어진 이미지의 감마값과 밝기를 자동으로 조정합니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+  * target_brightness (int): 목표 밝기. 기본값은 128입니다.
+  * target_gamma (float): 목표 감마값. 기본값은 2.5입니다.
+  * max_iterations (int): 최대 반복 횟수. 기본값은 10입니다.
+* Returns:
+  * numpy.ndarray: 감마값과 밝기가 조정된 이미지.
+
+* json        
+
+      {
+        "filter_name": "auto_adjust_gamma",
+        "params": {
+          "target_brightness": 128,
+          "target_gamma": 2.5,
+          "max_iterations": 10,
+        }
+      }
+
+## set_target_brightness
+* 주어진 이미지의 목표 밝기를 설정합니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+  * target_brightness (float): 목표 밝기.
+* Returns:
+  * numpy.ndarray: 밝기가 조정된 이미지.
+
+* json        
+
+      {
+        "filter_name": "set_target_brightness",
+        "params": {
+          "target_brightness": 128
+        }
+      }
+
+## text_filter
+* 주어진 이미지에 텍스트 필터를 적용하여 뚜렷한 글자를 얻습니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+  * kernel_size (int): 커널 크기. 기본값은 5입니다.
+  * blur_amount (float): 블러 강도를 조절하는 매개변수. 기본값은 0입니다.
+  * alpha (float): 원본 이미지와 흐린 이미지의 가중치 조절 매개변수. 기본값은 1.5입니다.
+  * beta (float): 원본 이미지와 흐린 이미지의 가중치 조절 매개변수. 기본값은 -0.5입니다.
+  * gamma (float): 밝기 조절 매개변수. 기본값은 0입니다.
+* Returns:
+  * numpy.ndarray: 텍스트 필터가 적용된 이미지.
+
+* json        
+
+      {
+        "filter_name": "text_filter",
+        "params": {
+          "kernel_size": 5,
+          "blur_amount": 0,
+          "alpha": 1.5,
+          "beta": -0.5,
+          "gamma": 0
+        }
+      }
+
+## remove_background
+* 주어진 이미지의 배경을 제거합니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+* Returns:
+  * numpy.ndarray: 배경이 제거된 이미지.
+
+* json        
+
+      {
+        "filter_name": "remove_background",
+        "params": {}
+      }
+
+## color_inversion
+* 주어진 이미지의 색상을 반전시킵니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+* Returns:
+  * numpy.ndarray: 색상이 반전된 이미지.
+
+* json        
+
+      {
+        "filter_name": "color_inversion",
+        "params": {}
+      }
+
+## filter_dark_pixels
+* 주어진 이미지에서 일정 밝기 이하인 픽셀을 필터링합니다.
+* Parameters:
+  * image (numpy.ndarray): 입력 이미지.
+  * threshold (int): 밝기 기준값.
+* Returns:
+  * numpy.ndarray: 필터링된 이미지.
+
+* json        
+
+      {
+        "filter_name": "filter_dark_pixels",
+        "params": {
+          "threshold": 128
+        }
+      }
+
+## cvtColor
+* Convert the color space of the input image using OpenCV's cvtColor function.
+* Args:
+  * image (np.ndarray): The image data as a NumPy array.
+  * mode (int): The color conversion code (e.g., cv2.COLOR_BGR2GRAY).        
+    * Enumerations: https://docs.opencv.org/3.4/d8/d01/group__imgproc__color__conversions.html
+* Returns:
+  * np.ndarray: The converted image as a NumPy array.
+
+* json        
+
+      {
+        "filter_name": "cvtColor",
+        "params": {
+          "mode": "cv2.COLOR_BGR2GRAY"
+        }
+      }
