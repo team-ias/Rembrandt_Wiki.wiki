@@ -1,4 +1,4 @@
-# [Rembrandt](https://github.com/nextlab-ai/image_preprocessing/wiki)
+# [Rembrandt HOME](https://github.com/nextlab-ai/image_preprocessing/wiki)
 ## [image_filter_class](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class)
 * ### [ImageProcessor](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#imageprocessor)
 * ### [AutomaticFoodFilter](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#automaticfoodfilterconfig_file-section_name)
