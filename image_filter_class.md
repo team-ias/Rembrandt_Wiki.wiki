@@ -6,12 +6,12 @@
   * `config_file`: JSON file path
   * `section_name`: 원하는 음식물 이름
 ```python
-    # 돈육 전처리 class 제작
-    config_file = '../food_config.json'
-    section_name = 'automatic_pork'
-    pork = AutomaticFoodFilter(config_file, section_name)
+# 돈육 전처리 class 제작
+config_file = '../food_config.json'
+section_name = 'automatic_pork'
+pork = AutomaticFoodFilter(config_file, section_name)
 
-    result_image = pork.process_image(test_image)
+result_image = pork.process_image(test_image)
 ```
 
 ## SharpeningFilter
