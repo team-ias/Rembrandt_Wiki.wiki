@@ -1,6 +1,6 @@
 # [Rembrandt](https://github.com/nextlab-ai/image_preprocessing/wiki)
 ## [image_filter_class](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class)
 * 이미지 전처리 함수 모음
-
+* ### [ImageProcessor](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#imageprocessor)
 ## [auto_contour_finder](https://github.com/nextlab-ai/image_preprocessing/wiki/auto_contour_finder)
 * 내부 & 외부 윤곽선 검출
