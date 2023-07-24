@@ -16,7 +16,7 @@
   * YELLOW
   * GREEN
   * BLUE
-  * MISNIGHT_BLUE
+  * MIDNIGHT_BLUE
   * PURPLE
   * PINK
   * BLACK
