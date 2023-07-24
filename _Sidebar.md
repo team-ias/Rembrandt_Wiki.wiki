@@ -1,1 +1,1 @@
-## auto_contour_finder
+## 이미지 전처리 라이브러리
