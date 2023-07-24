@@ -1,4 +1,4 @@
-## AutoContourFinder
+##[AutoContourFinder](https://github.com/nextlab-ai/image_preprocessing/wiki/AutoContourFinder)
 * 내부 & 외부 윤곽선 검출 및 표시 class
 
 ## ContourMode
