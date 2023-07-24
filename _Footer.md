@@ -5,3 +5,4 @@
 * ### [BGR](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#bgr)
 * ### [기타 함수](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#%EA%B8%B0%ED%83%80-%ED%95%A8%EC%88%98)
 ## [auto_contour_finder](https://github.com/nextlab-ai/image_preprocessing/wiki/auto_contour_finder)
+* ### [AutoContourFinder](https://github.com/nextlab-ai/image_preprocessing/wiki/auto_contour_finder#autocontourfinder)
