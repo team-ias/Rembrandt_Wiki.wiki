@@ -3,9 +3,12 @@
 
 ## ContourMode
 * 윤곽선 형태 지정 class
-  * RECTANGLE = "rectangle"
-  * ELLIPSE = "ellipse"
-  * POLYGON = "polygon"
-  * ORIGINAL = "original"
-  * INNER = "inner"
-  * OUTER = "outer"
+  * 내부, 외부 선택
+    * INNER
+    * OUTER
+  
+  * 형태
+    * RECTANGLE
+    * ELLIPSE
+    * POLYGON
+    * ORIGINAL
