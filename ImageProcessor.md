@@ -1,7 +1,7 @@
 # process_image
 * 주어진 이미지에 여러 이미지 처리 함수를 순차적으로 적용합니다.
 * json         
-
+```json
         {
           "음식물 이름": {
             "functions": [
@@ -14,7 +14,7 @@
             ]
           }
         }
-
+```
 # 이미지 전처리 함수 (functions)
 ## apply_clahe
 * 이미지에 CLAHE (Contrast Limited Adaptive Histogram Equalization)를 적용합니다.
@@ -26,7 +26,7 @@
   * numpy.ndarray: CLAHE가 적용된 이미지.    
 
 * json    
-
+```json
       {
         "filter_name": "apply_clahe",
         "params": {
@@ -34,7 +34,7 @@
           "tile_grid_size": (8, 8)
         }
       }
-
+```
 ## apply_unsharp_mask
 * 이미지에 언샤프 마스크(Unsharp Masking)를 적용하여 선명도를 향상시킵니다.
 * Parameters:
@@ -44,14 +44,14 @@
   * numpy.ndarray: 언샤프 마스크가 적용된 이미지.
 
 * json  
-      
+```json
       {
         "filter_name": "apply_unsharp_mask",
         "params": {
           "blur_amount": 1
         }
       }
-
+```
 ## apply_unsharp_mask2
 * 이미지에 언샤프 마스크(Unsharp Masking)를 적용하여 선명도를 향상시킵니다.
 * Parameters:
@@ -62,7 +62,7 @@
   * numpy.ndarray: 언샤프 마스크가 적용된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "apply_unsharp_mask2",
         "params": {
@@ -70,7 +70,7 @@
           "sharpen_strength": 6
         }
       }
-
+```
 ## stretch_histogram
 * 이미지의 히스토그램을 스트레칭하여 대비를 향상시킵니다.
 * Parameters:
@@ -79,12 +79,12 @@
   * numpy.ndarray: 히스토그램 스트레칭이 적용된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "stretch_histogram",
         "params": {}
       }
-
+```
 ## denoize
 * 이미지의 잡음을 제거합니다.
 * Parameters:
@@ -93,12 +93,12 @@
   * numpy.ndarray: 잡음이 제거된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "denoize",
         "params": {}
       }
-
+```
 ## enhance_gray
 * 주어진 이미지를 흑백 이미지로 변환한 후 sharpen 및 brightness 조절을 수행합니다.
 * Parameters:
@@ -113,7 +113,7 @@
   * numpy.ndarray: sharpen 및 brightness가 적용된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "enhance_gray",
         "params": {
@@ -125,7 +125,7 @@
           "sharpen_strength": 1.0
         }
       }
-
+```
 ## gaussian_blur
 * 이미지에 가우시안 블러(Gaussian blur)를 적용하여 smoothing합니다.
 * Parameters:
@@ -136,7 +136,7 @@
   * numpy.ndarray: 블러가 적용된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "gaussian_blur",
         "params": {
@@ -144,7 +144,7 @@
           "blur_amount": 3.0
         }
       }
-
+```
 ## equalize
 * 이미지에 히스토그램 평활화(Histogram Equalization)를 적용하여 대비를 향상시킵니다.
 * Parameters:
@@ -153,12 +153,12 @@
   * numpy.ndarray: 히스토그램 평활화가 적용된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "equalize",
         "params": {}
       }
-
+```
 ## convert_scale
 * 이미지의 스케일을 조정하고 밝기를 변경합니다.
 * Parameters:
@@ -169,7 +169,7 @@
   * numpy.ndarray: 스케일과 밝기가 조정된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "convert_scale",
         "params": {
@@ -177,7 +177,7 @@
           "beta": 30
         }
       }
-
+```
 ## adjust_gamma
 * 이미지의 감마값을 조정하여 밝기를 변경합니다.
 * Parameters:
@@ -187,14 +187,14 @@
   * numpy.ndarray: 감마값이 조정된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "adjust_gamma",
         "params": {
           "gamma": 1.0
         }
       }
-
+```
 ## get_image_brightness
 * 주어진 이미지의 밝기를 계산합니다.
 * Parameters:
@@ -203,12 +203,12 @@
   * float: 이미지의 평균 밝기.
 
 * json        
-
+```json
       {
         "filter_name": "get_image_brightness",
         "params": {}
       }
-
+```
 ## auto_adjust_gamma
 * 주어진 이미지의 감마값과 밝기를 자동으로 조정합니다.
 * Parameters:
@@ -220,7 +220,7 @@
   * numpy.ndarray: 감마값과 밝기가 조정된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "auto_adjust_gamma",
         "params": {
@@ -229,7 +229,7 @@
           "max_iterations": 10,
         }
       }
-
+```
 ## set_target_brightness
 * 주어진 이미지의 목표 밝기를 설정합니다.
 * Parameters:
@@ -239,14 +239,14 @@
   * numpy.ndarray: 밝기가 조정된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "set_target_brightness",
         "params": {
           "target_brightness": 128
         }
       }
-
+```
 ## text_filter
 * 주어진 이미지에 텍스트 필터를 적용하여 뚜렷한 글자를 얻습니다.
 * Parameters:
@@ -260,7 +260,7 @@
   * numpy.ndarray: 텍스트 필터가 적용된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "text_filter",
         "params": {
@@ -271,7 +271,7 @@
           "gamma": 0
         }
       }
-
+```
 ## remove_background
 * 주어진 이미지의 배경을 제거합니다.
 * Parameters:
@@ -280,12 +280,12 @@
   * numpy.ndarray: 배경이 제거된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "remove_background",
         "params": {}
       }
-
+```
 ## color_inversion
 * 주어진 이미지의 색상을 반전시킵니다.
 * Parameters:
@@ -294,12 +294,12 @@
   * numpy.ndarray: 색상이 반전된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "color_inversion",
         "params": {}
       }
-
+```
 ## filter_dark_pixels
 * 주어진 이미지에서 일정 밝기 이하인 픽셀을 필터링합니다.
 * Parameters:
@@ -309,14 +309,14 @@
   * numpy.ndarray: 필터링된 이미지.
 
 * json        
-
+```json
       {
         "filter_name": "filter_dark_pixels",
         "params": {
           "threshold": 128
         }
       }
-
+```
 ## cvtColor
 * Convert the color space of the input image using OpenCV's cvtColor function.
 * Args:
@@ -327,10 +327,11 @@
   * np.ndarray: The converted image as a NumPy array.
 
 * json        
-
+```json
       {
         "filter_name": "cvtColor",
         "params": {
           "mode": "cv2.COLOR_BGR2GRAY"
         }
       }
+```
