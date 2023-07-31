@@ -1,7 +1,7 @@
 ## [ImageProcessor](https://github.com/nextlab-ai/image_preprocessing/wiki/ImageProcessor)
 * 이미지 전처리 함수 모음 class
 
-## AutomaticFoodFilter(config_file, section_name)
+## AutomaticImageFilter(config_file, section_name)
 * JSON 파일을 이용해서 ImageProcessor 내의 함수를 순차적으로 적용한 결과를 얻을 수 있는 class
   * `config_file`: JSON file path
   * `section_name`: 원하는 음식물 이름
