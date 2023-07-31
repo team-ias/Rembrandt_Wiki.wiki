@@ -7,6 +7,10 @@
 > 3체널 이미지 전처리 함수 모음
 * ### [ImageProcessor](https://github.com/nextlab-ai/Rembrandt/wiki/ImageProcessor)
 
+## [grey_filter_class](https://github.com/nextlab-ai/Rembrandt/wiki/grey_filter_class)
+> 1체널 이미지 전처리 함수 모음
+* ### [GreyProcessor](https://github.com/nextlab-ai/Rembrandt/wiki/ImageProcessor)
+
 ## [automatic_process](https://github.com/nextlab-ai/Rembrandt/wiki/automatic_process)
 > 이미지 순차 처리 CLASS 모음
 * ### [BGR_FILTER](https://github.com/nextlab-ai/Rembrandt/wiki/automatic_process#bgr_filterconfig_file-section_name)
