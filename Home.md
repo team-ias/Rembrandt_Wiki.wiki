@@ -5,10 +5,13 @@
 
 ## [image_filter_class](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class)
 > 이미지 전처리 함수 모음
-* ### [ImageProcessor](https://github.com/nextlab-ai/image_preprocessing/wiki/ImageProcessor)
-* ### [AutomaticFoodFilter](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#automaticfoodfilterconfig_file-section_name)
-* ### [BGR](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#bgr)
-* ### [기타 함수](https://github.com/nextlab-ai/image_preprocessing/wiki/image_filter_class#%EA%B8%B0%ED%83%80-%ED%95%A8%EC%88%98)
+* ### [ImageProcessor](https://github.com/nextlab-ai/Rembrandt/wiki/ImageProcessor)
+
+## [automatic_process](https://github.com/nextlab-ai/Rembrandt/wiki/automatic_process)
+> 이미지 순차 처리 CLASS 모음
+* ### [BGR_FILTER](https://github.com/nextlab-ai/Rembrandt/wiki/automatic_process#bgr_filterconfig_file-section_name)
+* ### [GRAY_FILTER](https://github.com/nextlab-ai/Rembrandt/wiki/automatic_process#gray_filterconfig_file-section_name)
+* ### [AutomaticImageFilter](https://github.com/nextlab-ai/Rembrandt/wiki/automatic_process#automaticimagefilterconfig_file-section_name)
 
 ## [auto_contour_finder](https://github.com/nextlab-ai/image_preprocessing/wiki/auto_contour_finder)
 > 내부 & 외부 윤곽선 탐지
