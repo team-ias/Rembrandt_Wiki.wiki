@@ -21,3 +21,6 @@
 * ### [build_tree](https://github.com/nextlab-ai/image_preprocessing/wiki/hierarchy_tree#build_tree)
 * ### [build_tree_structure](https://github.com/nextlab-ai/image_preprocessing/wiki/hierarchy_tree#build_tree_structure)
 * ### [entire_tree_structure](https://github.com/nextlab-ai/image_preprocessing/wiki/hierarchy_tree#entire_tree_structure)
+
+## [image_utile](https://github.com/nextlab-ai/Rembrandt/wiki/image_utile)
+> 이미지 다루는 함수들
