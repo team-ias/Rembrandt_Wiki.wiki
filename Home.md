@@ -24,3 +24,4 @@
 
 ## [image_utile](https://github.com/nextlab-ai/Rembrandt/wiki/image_utile)
 > 이미지 다루는 함수들
+* ### [BGR](https://github.com/nextlab-ai/Rembrandt/wiki/image_utile#bgr)
