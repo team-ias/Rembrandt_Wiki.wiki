@@ -1,18 +1,25 @@
 ## [ImageProcessor](https://github.com/nextlab-ai/image_preprocessing/wiki/ImageProcessor)
 * 이미지 전처리 함수 모음 class
 
-## AutomaticImageFilter(config_file, section_name)
-* JSON 파일을 이용해서 ImageProcessor 내의 함수를 순차적으로 적용한 결과를 얻을 수 있는 class
-  * `config_file`: JSON file path
-  * `section_name`: 원하는 음식물 이름
-```python
-# 돈육 전처리 class 제작
-config_file = '../food_config.json'
-section_name = 'automatic_pork'
-pork = AutomaticFoodFilter(config_file, section_name)
+## SharpeningFilter(laplacian_force:float=5)
+* A class for applying various filters to images.
+        
+* Attributes:
+    kernels (dict): A dictionary of filter kernels.
+        Keys represent kernel types, and values are numpy arrays defining the kernels.
 
-result_image = pork.process_image(test_image)
+* Methods:
+    * add_kernel(kernel_type, kernel): Add a new filter kernel to the dictionary.
+    * get_kernels(): Get the dictionary of filter kernels.
+    * formatted_kernels(): Get a formatted string representation of the filter kernels.
+    * apply_filter(image, kernel_type): Apply a specified filter kernel to an image.
+
+*  Example:        
+```Python
+filter = SharpeningFilter()
+new_kernel = np.array([[0, -2, 0], [-2, 11, -2], [0, -2, 0]])
+filter.add_kernel(4, new_kernel)
+kernels = filter.get_kernels()
+formatted_kernels = filter.formatted_kernels()
+sharpened_image = filter.apply_filter(image, kernel_type)
 ```
-
-## SharpeningFilter
-* sharpening 필터를 선택해서 적용할 수 있는 class
