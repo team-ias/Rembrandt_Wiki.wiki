@@ -3,7 +3,7 @@
 * 컬러 이미지 저리 함수들과 이름 및 기능이 동일하다.
 
 ## GRAY_FILTER(config_file, section_name)
-* **`1체널`** 이미지를 자동으로 처리할 수 있는 CLASS
+* **`1채널`** 이미지를 자동으로 처리할 수 있는 CLASS
 * JSON 파일을 이용해서 ImageProcessor 내의 함수를 순차적으로 적용한 결과를 얻을 수 있는 class
   * `config_file`: JSON file path
   * `section_name`: 원하는 음식물 이름
