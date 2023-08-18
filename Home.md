@@ -9,7 +9,7 @@
 
 ## [grey_filter_class](https://github.com/nextlab-ai/Rembrandt/wiki/grey_filter_class)
 > 1체널 이미지 전처리 함수 모음
-* ### [GreyProcessor](https://github.com/nextlab-ai/Rembrandt/wiki/ImageProcessor)
+* ### [GreyProcessor](https://github.com/nextlab-ai/Rembrandt/wiki/grey_filter_class#greyprocessor)
 
 ## [automatic_process](https://github.com/nextlab-ai/Rembrandt/wiki/automatic_process)
 > 이미지 순차 처리 CLASS 모음
