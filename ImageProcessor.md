@@ -339,8 +339,8 @@
 ## apply_sharpening_filter
 * Apply a sharpening filter to an input image using the specified kernel.
 * Args:
-    * image (np.ndarray): The input image as a NumPy array.\n
-    * kernel_type (int): The type of sharpening kernel to use.\n
+    * image (np.ndarray): The input image as a NumPy array.
+    * kernel_type (int): The type of sharpening kernel to use.
 
      ```
         {
@@ -356,8 +356,8 @@
         }
     ```          
           
-    * append_kernel (bool, optional): If True, appends the new_kernel to the filter before applying. Defaults to False.\n
-    * new_kernel (np.ndarray or list, optional): A custom sharpening kernel to use. Required if append_kernel is True.\n
+    * append_kernel (bool, optional): If True, appends the new_kernel to the filter before applying. Defaults to False.
+    * new_kernel (np.ndarray or list, optional): A custom sharpening kernel to use. Required if append_kernel is True.
     * divide (float, optional): Value to divide the kernel by.
 
 * Returns:
