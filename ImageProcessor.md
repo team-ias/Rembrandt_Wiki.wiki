@@ -335,3 +335,45 @@
         }
       }
 ```
+
+## apply_sharpening_filter
+* Apply a sharpening filter to an input image using the specified kernel.
+* Args:
+    * image (np.ndarray): The input image as a NumPy array.\n
+    * kernel_type (int): The type of sharpening kernel to use.\n
+
+     ```
+        {
+            1: np.array([[-1, -1, -1], [-1, 9, -1], [-1, -1, -1]]),  # 언샤프 마스크 필터
+            2: np.array(
+                [[0, -1, 0], [-1, laplacian_force, -1], [0, -1, 0]]
+            ),  # 라플라시안 필터
+            3: np.array([[1, 1, 1], [1, 1, 1], [1, 1, 1]]) / 9.0,  # 평균 필터
+            4: np.array([[1, 2, 1], [2, 4, 2], [1, 2, 1]]) / 16.0,  # 가우시안 필터
+            5: np.array([[-1, 0, 1], [-2, 0, 2], [-1, 0, 1]]),  # sobel_x
+            6: np.array([[-1, -2, -1], [0, 0, 0], [1, 2, 1]]),  # sobel_y
+            7: np.array([[-2, -1, 0], [-1, 1, 1], [0, 1, 2]]),  # 엠보싱 필터
+        }
+    ```          
+          
+    * append_kernel (bool, optional): If True, appends the new_kernel to the filter before applying. Defaults to False.\n
+    * new_kernel (np.ndarray or list, optional): A custom sharpening kernel to use. Required if append_kernel is True.\n
+    * divide (float, optional): Value to divide the kernel by.
+
+* Returns:
+     * np.ndarray: The sharpened image as a NumPy array.
+* Raises:
+    * ValueError: If 'append_kernel' is True but 'new_kernel' is not provided or is not a numpy array.
+
+* json        
+```json
+      {
+        "filter_name": "apply_sharpening_filter",
+        "params": {
+          "kernel_type": 2,
+          "append_kernel": "True",
+          "new_kernel": [[0, -1, 0], [-1, 5, -1], [0, -1, 0]],
+          "divide": 1.0
+        }
+      }
+```
