@@ -1,3 +1,7 @@
+## CjhImage
+* Calculate the Log-Linear Look-Up Table (LUT)
+* applies Log-Linear transformation to each channel of the input image
+
 ## [GreyProcessor](https://github.com/nextlab-ai/image_preprocessing/wiki/ImageProcessor)
 * 이미지 전처리 함수 모음 class
 * 컬러 이미지 저리 함수들과 이름 및 기능이 동일하다.
