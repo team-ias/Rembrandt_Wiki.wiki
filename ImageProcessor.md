@@ -516,7 +516,7 @@
         "params": {
           "threshold": 125,
           "fill_value": 255,
-          "fill_down": True
+          "fill_down": "True"
         }
       }
 ```
