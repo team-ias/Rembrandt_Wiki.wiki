@@ -336,6 +336,210 @@
       }
 ```
 
+## apply_laplacian
+* Apply Laplacian edge detection to the input image.
+* Args:
+  * image (np.ndarray): The input image.
+  * kernel_size (int): The size of the Laplacian kernel.
+  * ddepth (int, optional): Depth of the output image. Defaults to cv2.CV_8U.
+      * cv2.CV_8U: 8비트 부호 없는 정수 (0 ~ 255 범위)
+      * cv2.CV_16U: 16비트 부호 있는 정수
+      * cv2.CV_32F: 32비트 부동 소수점
+  * Returns:
+      * np.ndarray: The Laplacian edge-detected image.
+
+```json
+      {
+        "filter_name": "apply_laplacian",
+        "params": {
+          "kernel_size": 3,
+          "ddepth": "cv2.CV_8U"
+        }
+      }
+```
+
+## apply_erosion
+* 침식(Erosion) 연산을 수행하여 이미지를 축소합니다.
+* Args:
+    * image (np.ndarray): 입력 이미지.
+    * kernel_size (int): 침식에 사용할 구조화 요소(커널)의 크기.
+    * iterations (int, optional): 침식 연산을 수행할 반복 횟수(기본값은 1).
+* Returns:
+    * np.ndarray: 침식된 이미지.
+
+```json
+      {
+        "filter_name": "apply_erosion",
+        "params": {
+          "kernel_size": 3,
+          "iteration": 1
+        }
+      }
+```
+
+## apply_dilation
+* 팽창(Dilation) 연산을 수행하여 이미지를 확장합니다.
+* Args:
+    * image (np.ndarray): 입력 이미지.
+    * kernel_size (int): 팽창에 사용할 구조화 요소(커널)의 크기.
+    * iterations (int, optional): 침식 연산을 수행할 반복 횟수(기본값은 1).
+* Returns:
+    * np.ndarray: 팽창된 이미지.
+
+```json
+      {
+        "filter_name": "apply_dilation",
+        "params": {
+          "kernel_size": 3,
+          "iteration": 1
+        }
+      }
+```
+
+## smoothing
+* 이미지를 평활화(Smoothing)합니다.
+* Args:
+    * gray_img (np.ndarray): 입력 이미지 (그레이스케일).
+    * kernel_size (int, optional): 커널의 크기 (평활화에 사용됨). 기본값은 3입니다.
+    * cell_value (float, optional): 커널 셀의 값. 기본값은 1.0입니다.
+* Returns:
+    * np.ndarray: 평활화된 이미지.
+
+```json
+      {
+        "filter_name": "smoothing",
+        "params": {
+          "kernel_size": 3,
+          "cell_value": 1.0
+        }
+      }
+```
+
+## smoothing_th
+* 임계값(threshold)을 적용한 이미지를 평활화(Smoothing)합니다.
+   * 마스킹 이미지를 생성한다.
+* Args:
+    * gray_img (np.ndarray): 입력 이미지 (그레이스케일).
+    * kernel_size (int, optional): 커널의 크기 (평활화에 사용됨). 기본값은 3입니다.
+    * threshold (int): 임계값. 기본값은 128
+    * cell_value (float, optional): 커널 셀의 값. 기본값은 1.0입니다.
+* Returns:
+    * np.ndarray: 임계값을 적용하고 평활화된 이미지.
+
+```json
+      {
+        "filter_name": "smoothing_th",
+        "params": {
+          "kernel_size": 3,
+          "threshold": 128,
+          "cell_value": 1.0
+        }
+      }
+```
+
+## set_soi_lut
+* SOI (Stretching of Intensity) LUT (Look-Up Table)를 설정합니다.
+* Args:
+    * low (int, optional): LUT의 하한 값. 기본값은 50
+    * high (int, optional): LUT의 상한 값. 기본값은 200
+* Returns:
+    * np.ndarray: 설정된 SOI LUT.
+
+## apply_soi
+* SOI (Stretching of Intensity) LUT를 적용하여 입력 이미지를 변환합니다.
+* Args:
+    * image (np.ndarray): 입력 이미지 (그레이스케일).
+    * low_value (int, optional): LUT의 하한 값. 기본값은 50
+    * high_value (int, optional): LUT의 상한 값. 기본값은 200
+* Returns:
+    * np.ndarray: SOI LUT가 적용된 이미지.
+
+```json
+      {
+        "filter_name": "apply_soi",
+        "params": {
+          "low_value": 50,
+          "high_value": 200
+        }
+      }
+```
+
+## min_filter
+* 주어진 컬러 이미지에 최소 필터(Min Filter)를 적용합니다.
+* Args:
+    * image (np.ndarray): 입력 컬러 이미지 (shape: (height, width, 3)).
+    * kernel_size (int): 필터의 크기.
+* Returns:
+    * np.ndarray: 최소 필터가 적용된 컬러 이미지.
+
+```json
+      {
+        "filter_name": "min_filter",
+        "params": {
+          "kernel_size": 3
+        }
+      }
+```
+
+## apply_deviation
+* 주어진 이미지에 표준 편차(Standard Deviation) 필터를 적용합니다.
+* Args:
+    * img (np.ndarray): 입력 이미지.
+    * kernel_size (int): 필터의 크기.
+    * threshold (int): 임계값.
+* Returns:
+    * np.ndarray: 표준 편차 필터가 적용된 이미지.
+
+```json
+      {
+        "filter_name": "apply_deviation",
+        "params": {
+          "kernel_size": 3,
+          "threshold": 125
+        }
+      }
+```
+
+## fill_out
+* 주어진 이미지에서 지정된 임계값 이하(또는 이상)의 픽셀을 특정 값으로 채웁니다.
+* Args:
+    * image (np.ndarray): 입력 이미지.
+    * threshold (int): 임계값.
+    * fill_value (int): 채울 값.
+    * fill_down (bool): True인 경우 임계값 이하의 픽셀을 채우고, False인 경우 임계값 이상의 픽셀을 채웁니다.
+* Returns:
+    * np.ndarray: 임계값 이하(또는 이상)의 픽셀을 채운 이미지.
+
+```json
+      {
+        "filter_name": "fill_out",
+        "params": {
+          "threshold": 125,
+          "fill_value": 255,
+          "fill_down": True
+        }
+      }
+```
+
+## adjust_image_brightness
+* 이미지의 밝기를 조절합니다.
+* Parameters:
+    * image (numpy.ndarray): 처리할 이미지.
+    * brightness_value (int): 이미지의 밝기를 조절할 값. 양수는 밝게, 음수는 어둡게 합니다.
+* Returns:
+    * numpy.ndarray: 밝기가 조절된 이미지.
+* Raises:
+    * ValueError: brightness_value가 -255보다 작거나 255보다 큰 경우.
+
+```json
+      {
+        "filter_name": "adjust_image_brightness",
+        "params": {
+          "brightness_value": 25
+        }
+      }
+```
+
 ## apply_sharpening_filter
 * Apply a sharpening filter to an input image using the specified kernel.
 * Args:
