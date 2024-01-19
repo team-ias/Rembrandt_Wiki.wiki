@@ -63,6 +63,7 @@ white_image = filtered_images[2]
   * in_out_mode (str, optional): Choose the contour mode ('inner' or 'outer') (default: 'inner').
   * contour_shape (str, optional): Contour detection mode: 'rectangle', 'ellipse', 'polygon', 'original' (default: 'original').
   * min_contour_size (float, optional): Minimum size (area) of contours to be drawn (default: 100.0).
+  * max_contour_size (float, optional): Maximum size (area) of contours to be drawn (default: 100.0).
   * epsilon (float, optional): 작을수록 원본과 비슷하게 근사화, polygon에서 사용 (default: 0.01)
   * original (bool, optional): Whether the image is the original image or not (default: False)\n
     * True: White background & black object\n
